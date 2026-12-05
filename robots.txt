@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fortune205404.github.io/sitemap.xml
+
+# 本站为静态资料核实页，可被搜索引擎收录
